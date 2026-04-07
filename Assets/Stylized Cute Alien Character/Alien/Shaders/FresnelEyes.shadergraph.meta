@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: 6696555c359361c43af1328f23ace257
+AssetOrigin:
+  serializedVersion: 1
+  productId: 247126
+  packageName: Stylized Cute Alien Character
+  packageVersion: 1.0.0
+  assetPath: Assets/Stylized Cute Alien Character/Alien/Shaders/FresnelEyes.shadergraph
+  uploadId: 563608
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {instanceID: 0}
+  useAsTemplate: 0
+  exposeTemplateAsShader: 0
+  template:
+    name: 
+    category: 
+    description: 
+    icon: {instanceID: 0}
+    thumbnail: {instanceID: 0}
